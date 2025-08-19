@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "Homework 1.html",
+    "href": "Homework 1.html",
+    "title": "Homework 1",
+    "section": "",
+    "text": "A Data Scientist is about being a scientist with data.\nThey are probably the same. They both work with data and try to extract some conclusions from said data.\nI guess I am a statistician, and since they are the same, I am also a data scientist."
+  },
+  {
+    "objectID": "Homework 1.html#section-1",
+    "href": "Homework 1.html#section-1",
+    "title": "Homework 1",
+    "section": "",
+    "text": "A Data Scientist is about being a scientist with data.\nThey are probably the same. They both work with data and try to extract some conclusions from said data.\nI guess I am a statistician, and since they are the same, I am also a data scientist."
+  },
+  {
+    "objectID": "Homework 1.html#section-2",
+    "href": "Homework 1.html#section-2",
+    "title": "Homework 1",
+    "section": "Section 2",
+    "text": "Section 2\n\ny &lt;- density(iris$Petal.Width)\nclass(y)\n\n[1] \"density\"\n\nstr(y)\n\nList of 7\n $ x        : num [1:512] -0.656 -0.648 -0.64 -0.633 -0.625 ...\n $ y        : num [1:512] 0.00163 0.0018 0.00199 0.00219 0.00241 ...\n $ bw       : num 0.252\n $ n        : int 150\n $ call     : language density.default(x = iris$Petal.Width)\n $ data.name: chr \"iris$Petal.Width\"\n $ has.na   : logi FALSE\n - attr(*, \"class\")= chr \"density\"\n\nplot(y)\n\n\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  }
+]

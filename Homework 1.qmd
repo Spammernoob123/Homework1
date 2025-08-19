@@ -1,0 +1,26 @@
+---
+title: "Homework 1"
+format: html
+editor: visual
+---
+
+## Section 1
+
+-   A Data Scientist is about being a scientist with data.
+
+-   They are probably the same. They both work with data and try to extract some conclusions from said data.
+
+-   I guess I am a statistician, and since they are the same, I am also a data scientist.
+
+## Section 2
+
+```{r}
+y <- density(iris$Petal.Width)
+class(y)
+
+str(y)
+
+plot(y)
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).
